@@ -1,0 +1,27 @@
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.card-custom {
+    border-radius: 15px;
+    box-shadow: 0px 6px 20px rgba(0,0,0,0.2);
+}
+
+.btn-custom {
+    background: linear-gradient(to right, #ff7e5f, #feb47b);
+    border: none;
+    color: white;
+    font-weight: bold;
+}
+
+.btn-custom:hover {
+    opacity: 0.9;
+}
+
+.title {
+    color: #4a4a4a;
+    font-weight: bold;
+}
